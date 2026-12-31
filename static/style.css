@@ -1,0 +1,30 @@
+:root{color-scheme:light dark;--bg:#f6f7fb;--card:#fff;--ink:#14213d;--soft:#55607a;--line:#d9deea;--accent:#1f4fd8;--good:#11693f;--warn:#8a5300;--bad:#a8232f}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1524;--card:#171f33;--ink:#e8ecf6;--soft:#a5afc8;--line:#2c3752;--accent:#8aa9ff;--good:#62d39b;--warn:#f0b45a;--bad:#ff8f97}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:52rem;padding:2rem 1rem 4rem;background:var(--bg);color:var(--ink);font:1rem/1.5 "IBM Plex Sans",system-ui,sans-serif;overflow-wrap:anywhere}
+h1{font-size:clamp(1.6rem,5vw,2.25rem);line-height:1.2;margin:0}
+header p{margin:.4rem 0 1rem;color:var(--soft)}
+input,select,button{font:inherit;min-height:2.75rem;padding:.5rem .75rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+#q{width:100%;min-height:3.5rem;font-size:1.15rem;border:2px solid var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button{cursor:pointer;color:var(--accent);font-weight:500}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.75rem}
+.filters select{flex:1 1 9rem;min-width:0}
+[hidden]{display:none!important}
+#summary{font-weight:600;margin:1.5rem 0 .75rem}
+#help button{margin:0 .5rem .5rem 0}
+ul{list-style:none;margin:0;padding:0;background:var(--card);border-radius:8px}
+li{padding:1rem 1.25rem;border-bottom:1px solid var(--line)}
+li:last-child{border:0}
+.top{display:flex;flex-wrap:wrap;gap:.25rem .75rem;justify-content:space-between;align-items:baseline}
+h2{font-size:1.1rem;margin:0}
+.status{font-weight:600;font-size:.875rem;color:var(--bad)}
+.Active{color:var(--good)}
+.Amalgamated,.Under{color:var(--warn)}
+.soft,dt{color:var(--soft);font-size:.875rem}
+.note{margin:.25rem 0;font-size:.875rem}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr));gap:.5rem 1rem;margin:.75rem 0}
+dd{margin:0;font-variant-numeric:tabular-nums}
+.number{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-variant-numeric:tabular-nums}
+.number button{font-size:.875rem}
+#more{display:block;width:100%;margin-top:1rem}

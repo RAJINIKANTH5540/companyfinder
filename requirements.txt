@@ -1,0 +1,4 @@
+flask
+rapidfuzz
+gunicorn
+pytest

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CompanyFinder: search companies by name or number</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>Find the right company</h1>
+  <p>Search by current name, old name or company number. Spelling mistakes are fine.</p>
+  <input id="q" type="search" maxlength="100" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-label="Company name, old name or company number" placeholder="Name or company number">
+  <p id="limit" class="soft" hidden>100 character limit reached.</p>
+  <div class="filters">
+    <select id="state" aria-label="State"><option value="">All states</option></select>
+    <select id="status" aria-label="Status"><option value="">All statuses</option></select>
+    <button id="clear" type="button" hidden>Clear filters</button>
+  </div>
+</header>
+<main>
+  <p id="summary" role="status">Loading companies…</p>
+  <div id="help"></div>
+  <ul id="list"></ul>
+  <button id="more" type="button" hidden>Show more</button>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
